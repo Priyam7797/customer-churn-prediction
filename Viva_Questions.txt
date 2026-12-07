@@ -1,0 +1,78 @@
+CUSTOMER CHURN PREDICTION - QUICK VIVA PREPARATION
+
+1. What is customer churn?
+Customer churn occurs when a customer stops using a company's product or service.
+
+2. What is the objective of this project?
+To use historical customer information to classify customers into churn and retained classes.
+
+3. Which dataset is used?
+The IBM Telco Customer Churn sample dataset.
+
+4. How many records and columns are in the commonly distributed dataset?
+7,043 records and 21 columns, including customer ID and target.
+
+5. What type of machine learning is used?
+Supervised machine learning, because the training records have known labels.
+
+6. Is this regression or classification?
+Binary classification because the target has two classes, Yes and No.
+
+7. Which algorithm is implemented?
+Logistic Regression.
+
+8. Why Logistic Regression?
+It is a suitable baseline for binary classification and provides class probabilities.
+
+9. What is the target variable?
+Churn. Yes is encoded as 1 and No as 0.
+
+10. Why is customerID removed?
+It is an identifier and does not represent a useful customer behaviour feature.
+
+11. Why convert TotalCharges to numeric?
+The CSV stores it as text, but the model's numeric preprocessing requires a numeric value.
+
+12. What is one-hot encoding?
+It converts categorical values into binary indicator columns so a machine learning model can process them.
+
+13. Why scale numerical features?
+Scaling puts numerical variables on comparable ranges and can help optimisation for Logistic Regression.
+
+14. Why split training and test data?
+To evaluate the model on records not used to fit it.
+
+15. What is stratified splitting?
+It preserves approximately the same class proportions in training and test subsets.
+
+16. Define accuracy.
+The fraction of all predictions that are correct.
+
+17. Define precision.
+Among cases predicted as churn, the fraction that truly churned.
+
+18. Define recall.
+Among actual churn cases, the fraction correctly identified.
+
+19. What is F1-score?
+The harmonic mean of precision and recall.
+
+20. What is a confusion matrix?
+A table showing true positives, true negatives, false positives and false negatives.
+
+21. What is MySQL used for?
+It provides relational database storage. This project can store prediction logs in a MySQL table.
+
+22. What is Streamlit used for?
+It creates a simple interactive web application using Python.
+
+23. Does the model guarantee a customer will leave?
+No. It estimates a probability based on patterns in historical sample data.
+
+24. What are the limitations?
+The dataset is a historical snapshot, may not represent all businesses, and does not provide a true time-based future prediction target.
+
+25. What can be improved?
+Compare more algorithms, tune hyperparameters, use cross-validation, add explainability and use time-stamped data.
+
+IMPORTANT: Learn your actual model metrics from outputs/metrics.json after running the training script.
